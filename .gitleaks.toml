@@ -1,0 +1,11 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "ARX-specific allowlist"
+paths = [
+  '''\.lock$''',
+  '''go\.sum$''',
+  '''package-lock\.json$''',
+  '''\.snap$''',
+]

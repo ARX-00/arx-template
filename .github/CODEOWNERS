@@ -1,0 +1,11 @@
+# Default: ARX-00 org owns everything
+* @ARX-00
+
+# Terraform changes require explicit review
+terraform/ @ARX-00
+*.tf @ARX-00
+
+# Security-sensitive files
+SECURITY.md @ARX-00
+.gitleaks.toml @ARX-00
+.github/workflows/ @ARX-00
